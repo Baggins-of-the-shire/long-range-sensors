@@ -5,8 +5,19 @@
     <link>https://baggins-of-the-shire.github.io/long-range-sensors/</link>
     <description>Robotic telescope captures, logged with the fault written on the label.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 01 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 15 Oct 2026 12:00:00 +0000</lastBuildDate>
     <atom:link rel="self" href="https://baggins-of-the-shire.github.io/long-range-sensors/feed.xml" type="application/rss+xml"/>
+    <item>
+      <title>Last Quarter Moon</title>
+      <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-last-quarter-moon</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/long-range-sensors/#p-last-quarter-moon</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
+      <category>solar-system</category>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-04-last-quarter-moon.jpg" alt="A last quarter Moon on a black background, lit along its left side with a ragged terminator running down the right where crater rims stand out in relief, the disc sitting high and right of centre." width="1200" height="1200"></p>
+<p>All the detail here sits along the terminator, where low sun catches the crater rims edge on and they stand up in relief. The background came out properly black, with no gradient and no banding worth reporting. The one thing to hold against it is the framing, because the disc sits high and right of centre instead of square in the frame.</p>
+<p>Canary Two, H filter.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-04-last-quarter-moon.jpg" length="37884" type="image/jpeg"/>
+    </item>
     <item>
       <title>Jellyfish Nebula</title>
       <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-jellyfish-nebula</link>

@@ -1,5 +1,24 @@
 [
   {
+    "slug": "last-quarter-moon",
+    "file": "2026-09-04-last-quarter-moon.jpg",
+    "designation": "Terra I",
+    "name": "Last Quarter Moon",
+    "class": "solar-system",
+    "grade": "nominal",
+    "fault": null,
+    "instrument": "Canary Two",
+    "optics": "Ultra-Wide-Field",
+    "site": "Teide Observatory, Canary Islands",
+    "filter": "H",
+    "captured": "2026-09-04T04:24Z",
+    "published": "2026-10-15",
+    "note": "All the detail here sits along the terminator, where low sun catches the crater rims edge on and they stand up in relief. The background came out properly black, with no gradient and no banding worth reporting. The one thing to hold against it is the framing, because the disc sits high and right of centre instead of square in the frame.",
+    "alt": "A last quarter Moon on a black background, lit along its left side with a ragged terminator running down the right where crater rims stand out in relief, the disc sitting high and right of centre.",
+    "w": 1200,
+    "h": 1200
+  },
+  {
     "slug": "jellyfish-nebula",
     "file": "2026-09-04-jellyfish-nebula.jpg",
     "designation": "IC 443",
