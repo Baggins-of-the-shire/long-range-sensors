@@ -5,8 +5,41 @@
     <link>https://baggins-of-the-shire.github.io/long-range-sensors/</link>
     <description>Robotic telescope captures, logged with the fault written on the label.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 15 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 01 Nov 2026 12:00:00 +0000</lastBuildDate>
     <atom:link rel="self" href="https://baggins-of-the-shire.github.io/long-range-sensors/feed.xml" type="application/rss+xml"/>
+    <item>
+      <title>Tarantula Nebula</title>
+      <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-tarantula-nebula</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/long-range-sensors/#p-tarantula-nebula</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+      <category>nebula</category>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-25-tarantula-nebula.jpg" alt="A large bright nebula with filamentary arms spreading out from a dense white knot of stars at its centre, set in a crowded star field, with a thin straight line crossing the whole frame from the top edge down to the lower left." width="1365" height="1365"></p>
+<p>The brightest star forming region we know of, sitting in the Large Magellanic Cloud, and the filaments really do spread out from the central knot like legs. The capture itself is one of the best in the log. What spoils it is the satellite that crossed the field while the shutter was open, leaving the hard straight line that runs from the top edge down to the lower left. The line carries colour because the satellite passed through more than one of the filtered frames that went into this composite.</p>
+<p>Australia One, LRGB filter. Degraded: Satellite transit.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-25-tarantula-nebula.jpg" length="399743" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Helix Nebula</title>
+      <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-helix-nebula</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/long-range-sensors/#p-helix-nebula</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+      <category>nebula</category>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-17-helix-nebula.jpg" alt="A ring shaped planetary nebula near the centre of a black star field, with a deep red outer ring and a blue green inner disc speckled with faint stars." width="1018" height="1018"></p>
+<p>What is left of a star much like the Sun, which threw off its outer layers and now lights them from the inside. The red ring is the outer edge of that shell and the blue green fill is gas further in, closer to the hot core and glowing in a different line. There is nothing to report against this one. The sky between the stars measures flat right across the frame, with no gradient and no banding, and at roughly 25 arcminutes across the nebula sits inside a 36 arcminute field with room to spare.</p>
+<p>Canary One, LRGB filter.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-17-helix-nebula.jpg" length="94527" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Pleiades</title>
+      <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-pleiades</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/long-range-sensors/#p-pleiades</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+      <category>cluster</category>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-04-pleiades.jpg" alt="A sparse monochrome star field on black, with one bright star at upper left and a brighter one right of centre, both showing cross shaped diffraction spikes, and a scattering of fainter stars across the rest of the frame." width="1365" height="1365"></p>
+<p>This is the Pleiades, and you would never know it. At 1.62 arcseconds per pixel the frame covers about 37 arcminutes, while the cluster runs to something like 110, so only a corner of it ever reached the sensor. What is left is a handful of member stars and a lot of empty sky. Nothing went wrong during the capture itself, the background is flat and the stars stay round into the corners. The mistake was pointing a half meter at a target this wide in the first place.</p>
+<p>Australia One, L filter. Degraded: Field too narrow.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-04-pleiades.jpg" length="55760" type="image/jpeg"/>
+    </item>
     <item>
       <title>Last Quarter Moon</title>
       <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-last-quarter-moon</link>
