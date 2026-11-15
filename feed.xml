@@ -5,8 +5,30 @@
     <link>https://baggins-of-the-shire.github.io/long-range-sensors/</link>
     <description>Robotic telescope captures, logged with the fault written on the label.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 01 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 12:00:00 +0000</lastBuildDate>
     <atom:link rel="self" href="https://baggins-of-the-shire.github.io/long-range-sensors/feed.xml" type="application/rss+xml"/>
+    <item>
+      <title>Flame Nebula</title>
+      <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-flame-nebula</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/long-range-sensors/#p-flame-nebula</guid>
+      <pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
+      <category>nebula</category>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-17-flame-nebula.jpg" alt="A bright nebula with a dark forked dust lane down its centre, glowing pale grey against a black sky, with a very bright star at the lower right inside a large soft halo and faint vertical stripes crossing the whole frame." width="1365" height="1365"></p>
+<p>The Flame sits just off Alnitak, the easternmost star in Orion&#x27;s belt, and the dark lane splitting it down the middle is foreground dust rather than a gap in the gas. This luminance frame reads far better than the colour version taken the same night. The fault is in the readout. Fine vertical stripes run the full height of the frame on scales of four to nine pixels, close to four times the equivalent variation measured across rows. Stars come out stretched along one axis by about a third rather than round. The broad glow at the lower right is scattered light from Alnitak and not a sky gradient, which masking the bright stars confirms. At 14 arcminutes the field holds only the inner part of a nebula about twice that wide.</p>
+<p>Canary Two, L filter. Degraded: Sensor banding.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-17-flame-nebula.jpg" length="162124" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Snake Nebula</title>
+      <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-snake-nebula</link>
+      <guid isPermaLink="true">https://baggins-of-the-shire.github.io/long-range-sensors/#p-snake-nebula</guid>
+      <pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
+      <category>nebula</category>
+      <description><![CDATA[<p><img src="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-16-snake-nebula.jpg" alt="An extremely dense field of orange and white stars filling the whole frame, broken by several irregular dark patches where no stars show through, the largest of them above and left of centre." width="1600" height="1090"></p>
+<p>A dark nebula shows itself by blocking light rather than giving any off, and Barnard 72 is a winding lane of cold dust lying in front of the Ophiuchus Milky Way. The capture is technically clean. The sky between the stars measures flat right across the frame, with no gradient and no banding, and at roughly 30 arcminutes the cloud sits well inside a 53 arcminute field. What fails here is legibility. The background is so crowded that the dust reads as a scatter of separate dark patches instead of the continuous S curve the object is named for, and star density swings about six times across the frame, offering the eye false lanes to follow. Seven pixels in every thousand are blown star cores.</p>
+<p>Canary Three, M filter. Degraded: Subject lost in field.</p>]]></description>
+      <enclosure url="https://baggins-of-the-shire.github.io/long-range-sensors/images/2026-09-16-snake-nebula.jpg" length="451883" type="image/jpeg"/>
+    </item>
     <item>
       <title>Tarantula Nebula</title>
       <link>https://baggins-of-the-shire.github.io/long-range-sensors/#p-tarantula-nebula</link>
